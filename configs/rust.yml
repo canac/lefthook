@@ -1,0 +1,17 @@
+min_version: 2.0.0
+
+pre-commit:
+  piped: true
+  commands:
+    fmt:
+      glob: "*.rs"
+      run: cargo fmt --all
+      stage_fixed: true
+
+    clippy:
+      glob: "*.{rs,toml,lock}"
+      run: cargo clippy --all-targets -- --deny warnings
+
+    test:
+      glob: "*.{rs,toml,lock}"
+      run: cargo test
