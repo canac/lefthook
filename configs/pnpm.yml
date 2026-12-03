@@ -13,8 +13,8 @@ pre-commit:
       run: pnpm exec oxlint --fix --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
 
-    typecheck:
-      run: pnpm run --if-present typecheck
+    types-check:
+      run: pnpm run --if-present types:check
 
     test:
       run: pnpm run --if-present test
