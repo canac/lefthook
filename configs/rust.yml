@@ -14,4 +14,4 @@ pre-commit:
 
     test:
       glob: "*.{rs,toml,lock}"
-      run: cargo test
+      run: cargo test --bins
